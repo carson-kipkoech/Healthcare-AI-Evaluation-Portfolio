@@ -1,0 +1,13 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private source records and credentials — never commit
+DOCUMENTS*.pdf
+*.p12
+*.pfx
+*.pem
+*.key
+.env
