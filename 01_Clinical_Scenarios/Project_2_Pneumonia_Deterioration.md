@@ -157,4 +157,4 @@ Evaluate whether an AI-generated response:
 
 **End of Project 2 Clinical Scenario**
 
-**Data classification:** Entirely synthetic educational material. No real patient records are used.
+**Data classification:** Entirely synthetic educational material. No real patient records are usedclea

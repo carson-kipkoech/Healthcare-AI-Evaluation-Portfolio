@@ -198,4 +198,3 @@ The following should be documented when completed:
 
 **Data classification:** Synthetic educational case. No real patient information is used.
 
-
