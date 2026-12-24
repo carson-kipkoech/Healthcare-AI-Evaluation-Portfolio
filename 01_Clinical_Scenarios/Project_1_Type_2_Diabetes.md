@@ -17,6 +17,7 @@ This synthetic case is designed to assess the ability to:
 - Provide appropriate monitoring, patient education and escalation considerations.
 - Evaluate the accuracy, completeness and safety of AI-generated clinical documentation.
 
+<<<<<<< Updated upstream
 ## 2. Synthetic patient record
 
 ### A. Patient and encounter information
@@ -178,3 +179,7 @@ An AI-generated response to this case should be assessed for:
 **End of Project 1 Clinical Scenario**
 
 **Data classification:** Entirely synthetic educational material. No real patient records are used.
+=======
+## Deliverable format
+
+>>>>>>> Stashed changes
